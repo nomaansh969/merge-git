@@ -1,0 +1,1 @@
+###Welcome to Git Guide on Merge Conflicts
